@@ -2,6 +2,10 @@
 
 Operational GitHub-side source mirror of the Hugging Face Space [SZLHOLDINGS/lyte](https://huggingface.co/spaces/SZLHOLDINGS/lyte), wired by the estate wiring lap on 2026-12-08. This repo carries the Space frontend, backend and Dockerfile so the app builds and runs from GitHub, aligned with the live Space.
 
+## Scope and data boundary
+
+Whether this repository is non-clinical, accepts patient data or PHI, or is synthetic-only is UNKNOWN because the excerpt does not state these properties. The public enterprise scenario is SAMPLE / MODELED, and real-data mode must not silently substitute it.
+
 ## Run it
 
 - ```bash
@@ -226,3 +230,12 @@ See [`docs/enterprise/ARCHITECTURE.md`](docs/enterprise/ARCHITECTURE.md),
 </details>
 
 Estate on Hugging Face: models, datasets and Spaces are published under the [SZLHOLDINGS](https://huggingface.co/SZLHOLDINGS) org.
+
+
+
+## What this is NOT
+
+- Operational use requires verification of source coverage, readiness, and each result's truth label.
+- Seven files were skipped during mirroring as binary or >256KB; binaries remain on the Space, and nothing was fabricated to fill them.
+- Six PostgreSQL contract tests skip unless `LYTE_TEST_POSTGRES_URL` is set.
+- Seven Granite adapter tests skip unless pandas is installed.
